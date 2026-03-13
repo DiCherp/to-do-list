@@ -1,0 +1,136 @@
+.main-modal{
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+}
+
+#addNoteForm{
+    width: 500px;
+    height: 289px;
+    position: fixed;
+    border: 1px solid white;
+    margin-top: 100px;
+    border-radius: 16px;
+    background-color: #252525;
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px 10px 20px;
+    transform: translateY(-410px);
+    opacity: 0;
+    transition: all 0.4 ease;
+}
+
+.form-title{
+    color: white;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.new-note-name{
+    display: flex;
+    width: 100%;
+    height: 38px;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 8px 16px;
+    box-sizing: border-box;
+    padding: 0px 8px;
+    box-sizing: border-box;
+}
+
+#newNoteName{
+    background-color: #252525;
+    border: none;
+    color: white;
+    outline: none;
+    width: 100%;
+}
+
+.button-group{
+    display: flex;
+    margin-top: auto;
+}
+
+.button-group #cancel{
+    background-color: #252525;
+    color: #6C63FF;
+    padding: 10px 22px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #6C63FF;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease;
+
+}
+
+.button-group input:last-child{
+    background-color: #6C63FF;
+    color: white;
+    padding: 10px 22px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: none;
+    height: 38px;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.5s ease;
+}
+
+.button-group input:last-child:hover{
+    background-color: #534CC2;
+    transition: all 0.5s ease;
+}
+
+.button-group #cancel:hover{
+    color: #534CC2;
+    border-color: #534CC2;
+    transition: all 0.5s ease;
+
+}
+
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    background-color: black;
+    transition: all 0.4s ease;
+}
+
+.main-modal.hide #addNoteForm{
+    transform: translateY(-400px);
+    transition: all 0.4s ease;
+}
+
+.main-modal.hide .overlay {
+    background-color: rgba(0, 0, 0, 0);
+    transition: background-color 0.3s ease;
+}
+
+.main-modal.open #addNoteForm{
+    transform: translateY(0px);
+    transition: transform 0.4s ease;
+    opacity: 1;
+    z-index: 101;
+}
+
+.main-modal.open .overlay{
+    background-color: rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s ease;
+    opacity: 0.6;
+    z-index: 100;
+}

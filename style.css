@@ -1,0 +1,211 @@
+body {
+    background-color: #252525;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    font-family: "Kanit",  sans-serif;
+    margin: 0;
+    gap: 16px;
+}
+
+#addNote{
+    background-color: #6C63FF;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    border: 1px solid #6C63FF;
+    transition: all 0.5s ease;
+}
+
+header, 
+.main-content {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+}
+
+.search-filter-line{
+    display: flex;
+    gap: 16px;
+    height: 38px;
+    width: 100%;
+    align-items: center;
+}
+
+.search-block{
+    display: flex;
+    width: 595px;
+    height: 38px;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 8px 16px;
+    box-sizing: border-box;
+}
+
+
+.inputs{
+    background-color: #252525;
+    border: none;
+    color: white;
+    outline: none;
+    width: 558px;
+}
+
+.taskEdit{
+    font-size: 24px;
+    width: 300px;
+    text-transform: uppercase;
+}
+
+
+.color-theme{
+    width: 38px;
+    height: 38px;
+    background-color: #6C63FF;
+    border-radius: 5px;
+}
+
+
+.main-text{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-text p{
+    font-size: 26px;
+    color: white;
+}
+
+.main-content{
+    height: 545px;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+#addNote{
+    position: absolute;
+    bottom: 20px;
+    right: 0px;
+}
+
+#addNote:hover{
+    background-color: #534CC2;
+    transition: all 0.5s ease;
+
+}
+
+#notesList{
+    width: 520px;
+    height: 545px;
+    display: flex;
+    flex-direction: column;
+}
+
+ul {
+    list-style-type: none;
+    width: 520px;
+    padding-inline-start: 0;
+    margin: 0;
+}
+
+
+.noteLi{
+    color: white;
+    font-size: 20px;
+    width: 100%;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 5px 0px;
+}
+
+.checkNote{
+    width: 26px;
+    height: 26px;
+    position: relative;
+}
+
+.checkNote input{
+    display: none;
+}
+
+.checkNote span{
+    content: "";
+    width: 26px;
+    height: 26px;
+    border: 1px solid #6C63FF;
+    border-radius: 2px;
+    display: inline-block;
+    transition: all 0.6s ease;
+}
+
+.checkNote span::after {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 3px;
+    width: 7px;
+    height: 14px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+    opacity: 0;
+    transition: all 0.6s ease;
+}
+
+.checkNote input:checked + span{
+    background-color: #6C63FF;
+    transition: all 0.6s ease;
+}
+
+.checkNote input:checked + span::after {
+    opacity: 1;
+    transition: all 0.6s ease;
+}
+
+.noteTitle p{
+    margin: 0;
+}
+
+.noteTools{
+    margin-left: auto;
+    display: flex;
+    gap: 5px;
+    
+}
+
+.taskBorder{
+    width: 100%;
+    height: 1px;
+    background-color: #6C63FF;
+    margin: 5px 0;
+}
+
+.complete{
+    text-decoration: line-through;
+    color: #888;
+    transition: color 0.5s ease;
+
+}
+
+.taskTool{
+    background-color: #252525;
+    border: none;
+}
+
+.taskTool svg{
+    transition: all 0.5s ease;
+}
+
+.taskTool svg:hover {
+    fill: #888;
+    transition: all 0.5s ease;
+}
